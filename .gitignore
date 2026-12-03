@@ -1,4 +1,9 @@
 data/
-.env
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
 .ipynb_checkpoints/
 __pycache__/
